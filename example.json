@@ -1,0 +1,6 @@
+{
+  "body": "Example inventory snapshot",
+  "if_none_match": [
+    "W/\"older-version\""
+  ]
+}
